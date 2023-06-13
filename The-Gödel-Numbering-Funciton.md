@@ -1,4 +1,3 @@
-# The Gödel numbering function
 _Disclaimer: this function was not developed by me. It was taken directly from Prof. [Heiko Körner](https://www.h-ka.de/en/about-hka/organization-people/staff-search/person/heiko-koerner)'s lecture notes on theoretical computer science._
 
 This Gödel numbering function encodes a Turing machine into a (binary) number. Since this function serves mostly as an educational example it only accepts Turing machines with the tape alphabet {0, 1, □} as an input. The Turing machines themselves are described as Turing tables. In the following we will use this TM as an example:
