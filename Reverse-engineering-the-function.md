@@ -11,7 +11,7 @@ However, a binary number representing an encoded Turing machine always follows c
 Not that we clarified the rules we can start analyzing our number. 
 
 # The analysis
-In this section it is assumed that the code had a valid Gödel number as an input.
+In this section it is assumed that the code got a valid Gödel number as an input.
 
 To analyze the number it is first broken down into an array of single digits. While looking at a digit we have to somehow know if at the moment we are analyzing a _state_, a _symbol_ or a _direction_ encoding, this is simply done via pattern matching. Because we assumed the number to be valid, it has to start with the encoding of a _state_.
 
