@@ -10,7 +10,7 @@ Z1 | (Z1, 0, L) | (Z2, 0, N) |
 Z2 | (   --   ) | (   --   ) |
 ```
 # Step 1
-The Turing machine gets extended, so that all transitions for all symbols of the alphabet are listed. Undefined transitions are listed as ´(   --   )´.
+The Turing machine gets extended, so that all transitions for all symbols of the alphabet are listed. Undefined transitions are listed as `(   --   )`.
 In our example all transitions for the _Blank □_ symbol are missing:
 ```
    |     0      |     1      |     □      |
